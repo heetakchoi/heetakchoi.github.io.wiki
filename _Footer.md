@@ -1,1 +1,0 @@
-Copyright endofhope.com All rights reserved.
